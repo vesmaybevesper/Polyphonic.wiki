@@ -1,1 +1,1 @@
-Welcome to the Extended-Sound-Tags wiki!
+Welcome to the Polyphonic wiki!
